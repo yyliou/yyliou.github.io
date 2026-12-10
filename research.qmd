@@ -171,6 +171,10 @@ My research has primarily been published in international journals within the fi
 ::::::: paper-entry
 ::: paper-tag
 Land Econ.
+
+```{=html}
+<a href="https://plu.mx/plum/a/?doi=10.3368%2Fle.103.3.091525-0080R2" class="plumx-plum-print-popup" data-popup="right" data-size="large" data-site="plum" data-hide-when-empty="false"></a>
+```
 :::
 
 ::: paper-title
@@ -178,15 +182,23 @@ Land Econ.
 :::
 
 ::: paper-meta
-[***Land Economics***](https://le.uwpress.org/), forthcoming, 103(3), 2027 (with Hung-Hao Chang). †\*
+[***Land Economics***](https://le.uwpress.org/), advance online publication, 2026 (with Hung-Hao Chang). †\*
 :::
 
 ::: paper-links
-[Abstract]{.paper-btn .abs-toggle} [SSCI]{.idx-badge} [ABDC A]{.idx-badge} [AJG 3]{.idx-badge}
+[Journal](https://doi.org/10.3368/le.103.3.091525-0080R2){.paper-btn} [Abstract]{.paper-btn .abs-toggle} [BibTeX]{.paper-btn .bib-toggle} [SSCI]{.idx-badge} [ABDC A]{.idx-badge} [AJG 3]{.idx-badge}
 :::
 
 ```{=html}
 <div class="abstract-box"><p>Aquavoltaics is a dual-use system that integrates solar power generation with aquaculture. This study examines the impact of aquavoltaics land zoning policies on farmland prices in Taiwan. Instead of converting land from agricultural production, this policy regime is built on a principle of land-use complementarity. By utilizing farmland transaction data and the difference-in-differences method to exploit the staggered introduction of designated zones, we find a 13.5% increase in farmland prices. This result suggests that the increase in farmland prices may reflect the potential positive value of policy-created development rights associated with the future development of aquavoltaics on eligible land.</p></div>
+<div class="bibtex-box"><pre><code>@article{chang2026aquavoltaics,
+  title   = {Does the Development of Aquavoltaics Policy Affect Farmland Price?},
+  author  = {Chang, Hung-Hao and Liou, Yu-You},
+  journal = {Land Economics},
+  year    = {2026},
+  note    = {Advance online publication},
+  doi     = {10.3368/le.103.3.091525-0080R2},
+}</code></pre></div>
 ```
 :::::::
 
