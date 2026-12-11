@@ -179,7 +179,7 @@ Land Econ.
 :::
 
 ::: paper-meta
-[***Land Economics***](https://le.uwpress.org/), advance online publication, 2026 (with Hung-Hao Chang). †\*
+[***Land Economics***](https://le.uwpress.org/), 103(3), advance online publication, 2026 (with Hung-Hao Chang). †\*
 :::
 
 ::: paper-links
@@ -192,6 +192,8 @@ Land Econ.
   title   = {Does the Development of Aquavoltaics Policy Affect Farmland Price?},
   author  = {Chang, Hung-Hao and Liou, Yu-You},
   journal = {Land Economics},
+  volume  = {103},
+  number  = {3},
   year    = {2026},
   note    = {Advance online publication},
   doi     = {10.3368/le.103.3.091525-0080R2},
