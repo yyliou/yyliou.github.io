@@ -1,0 +1,81 @@
+---
+title: "劉昱佑"
+lang: zh-TW
+pagetitle: "Yu-You Liou 劉昱佑"
+subtitle: ""
+description: "國立臺灣大學農業經濟學系博士候選人<br>實踐大學國際企業英語學士學位學程兼任講師"
+description-meta: "我目前是國立臺灣大學農業經濟學系博士候選人，同時在實踐大學兼任講師，教授大學部統計學、數據分析與程式設計應用等課程。研究興趣包括環境經濟與自然資源管理、運輸經濟與交通安全、農業經濟、土地與住宅市場，以及應用個體計量與因果推論。"
+open-graph:
+  description: "我目前是國立臺灣大學農業經濟學系博士候選人，同時在實踐大學兼任講師，教授大學部統計學、數據分析與程式設計應用等課程。研究興趣包括環境經濟與自然資源管理、運輸經濟與交通安全、農業經濟、土地與住宅市場，以及應用個體計量與因果推論。"
+twitter-card:
+  description: "我目前是國立臺灣大學農業經濟學系博士候選人，同時在實踐大學兼任講師，教授大學部統計學、數據分析與程式設計應用等課程。研究興趣包括環境經濟與自然資源管理、運輸經濟與交通安全、農業經濟、土地與住宅市場，以及應用個體計量與因果推論。"
+about:
+    template: trestles
+    image: pic.webp
+    links: []
+---
+
+我於臺中出生，大學就讀國立臺灣大學農業經濟學系與政治學系，之後取得農業經濟學與統計學碩士學位，目前是臺大農業經濟學系博士候選人。我的研究聚焦於環境與資源經濟，關注政策如何影響人的行為、資源配置與社會福祉。
+
+我的研究涵蓋農業、能源、交通與都市，使用因果推論與大規模資料，探討環境資源、能源轉型、道路安全、大眾運輸與都市環境等議題。
+
+John Tukey 曾說：「The best thing about being a statistician is that you get to play in everyone’s backyard.」雖然我不是統計學家，但對我而言，這也是研究有趣的地方。
+
+除了研究，我也從事教學，目前於實踐大學教授統計學、數據分析與程式設計應用。我希望持續從真實世界的重要問題出發，並以資料與實證方法理解政策如何形塑我們的環境與社會。
+
+## **學歷**
+
+- 國立臺灣大學農業經濟學系博士候選人（115年–迄今）
+- 國立臺灣大學農業經濟學系博士生（Fellowship）（111年–115年）
+- 國立臺灣大學[統計碩士](https://yyliou.github.io/yyliou/cv/doc/ms-diploma-zh.pdf)（109年–110年）
+- 國立臺灣大學[農業經濟學碩士](https://yyliou.github.io/yyliou/cv/doc/ms-diploma-zh.pdf)（108年–110年）
+- 國立臺灣大學[政治學學士](https://yyliou.github.io/yyliou/cv/doc/bs-diploma-zh.pdf)（105年–108年）
+- 國立臺灣大學[農業經濟學學士](https://yyliou.github.io/yyliou/cv/doc/bs-diploma-zh.pdf)（104年–108年）
+
+## **工作經歷**
+
+- **研究助理及教學助理**，國立臺灣大學生物資源暨農學院農業經濟學系（108年–迄今）
+- **研究助理**，國立臺灣大學生物資源暨農學院農業零碳技術與管理創新研究中心（112年–迄今）
+- [**兼任講師**](https://yyliou.github.io/yyliou/cv/doc/appointment-letters.pdf)，實踐大學國際企業英語學士學位學程（113年–迄今）
+- **研究助理**，國立臺灣大學生物資源暨農學院生態工程研究中心（110年–111年）
+
+## **獲獎與補助**
+
+- 國家科學及技術委員會，[博士生研究獎學金](https://www.aca.ntu.edu.tw/WebUPD/aca/GAADService/111%E5%8D%9A%E5%A3%AB%E7%94%9F%E7%8D%8E%E5%AD%B8%E9%87%91%E7%8D%8E%E9%87%91-%E5%9C%8B%E7%A7%91%E6%9C%83%E6%A0%B8%E9%85%8D%28%E8%88%8A%E7%A8%B1%E6%A4%B0%E6%9E%97%E5%84%AA%E7%A7%80%29%E7%8D%8E%E5%8B%B5%E5%90%8D%E5%86%8Av1140821.pdf)（111年–115年）
+- 國立臺灣大學，115學年度亞細亞銀行獎學金（115年）
+- 臺北市政府，[115年度獎勵研究報告運用資料優等獎](https://yyliou.github.io/yyliou/cv/cert/award-2026-taipei-data-utilization.pdf)（115年）
+- 國立臺灣大學生物資源暨農學院，[114學年度博士班學生學術論文獎](https://yyliou.github.io/yyliou/cv/cert/award-2025-student-academic-paper.pdf)（115年）
+- 國立臺灣大學生物資源暨農學院，[114年中環傑出學生研究獎](https://yyliou.github.io/yyliou/cv/cert/award-2025-cmc-outstanding-student-research.pdf)（114年）
+- 實踐大學，[114學年度教師全英語授課課程獎勵](https://yyliou.github.io/yyliou/cv/cert/award-2025-emi-teaching.pdf)（114年）
+- 國家科學及技術委員會，補助國內研究生出席國際學術會議（114年）
+- 社團法人國立臺灣大學農業經濟學系全國系友會，[母系學生出國參與學術研討會補助獎學金](https://yyliou.github.io/yyliou/cv/cert/award-2025-alumni-conference-travel.pdf)（114年）
+- 國家政策研究基金會，[孫運璿研究獎金](https://www.cna.com.tw/news/aipl/202210110247.aspx)（111年–112年）
+- 國立臺灣大學，[107學年度學生利他獎](https://yyliou.github.io/yyliou/cv/cert/award-2019-altruistic.pdf)（108年）
+
+## **社會服務**
+
+- 中華民國陸軍澎湖防衛指揮部，[裝騎營第二連二兵](https://yyliou.github.io/yyliou/cv/cert/award-2022-penghu-honor.pdf)（111年）
+- 臺中市政府，[第一屆青年事務諮詢委員會議題小組青年委員](https://yyliou.github.io/yyliou/cv/cert/service-2019-taichung-youth-advisory.pdf)（108年–110年）
+- 臺中市政府，[第一、二、三屆青年事務審議會青年代表](https://yyliou.github.io/yyliou/cv/cert/service-2018-taichung-youth-review.pdf)（105年–108年）
+
+## **推薦人**
+
+- [**張宏浩**](https://sites.google.com/view/hh-chang)\
+  國立臺灣大學農業經濟學系特聘教授兼生物資源暨農學院副院長\
+  [hunghaochang@ntu.edu.tw](mailto:hunghaochang@ntu.edu.tw)
+- [**廖培安**](https://uscetp.usc.edu.tw/var/file/102/1102/img/149873815.pdf)\
+  實踐大學國際企業英語學士／碩士學位學程教授兼學程主任、管理學院院長及國際學院院長\
+  [paliao@g2.usc.edu.tw](mailto:paliao@g2.usc.edu.tw)
+- [**Chad D. Meyerhoefer**](https://business.lehigh.edu/directory/chad-d-meyerhoefer)\
+  美國理海大學（Lehigh University）經濟學系 Arthur F. Searing 講座教授兼系主任\
+  [chm308@lehigh.edu](mailto:chm308@lehigh.edu)
+
+::: paper-note
+*註*：依姓氏筆畫排列，外籍推薦人列於最後。
+:::
+
+## **致謝**
+
+衷心感謝[**張宏浩**](https://sites.google.com/view/hh-chang)教授在我碩士與博士求學過程中給予的學術指導、研究啟發與個人支持，其教誨對我影響深遠，永誌於心。
+
+此外，謹向以下單位致上誠摯謝意：國家科學及技術委員會、臺北市政府、國立臺灣大學、國立臺灣大學生物資源暨農學院、國立臺灣大學農業經濟學系全國系友會、實踐大學、國家政策研究基金會、中環股份有限公司及國泰銀行。各單位的經費補助與獎勵，給予我在學術研究與教學工作上的實質支持。

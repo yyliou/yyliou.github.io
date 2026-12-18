@@ -1,0 +1,33 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+/.quarto/
+**/*.quarto_ipynb
+
+.chars.txt
+fonts/_backup/
+
+.DS_Store
+
+# pCloud FUSE temp artifacts
+.fuse_hidden*
+
+# Full source fonts (site uses -sub.woff2 subsets only)
+fonts/*.otf
+
+# Python bytecode
+__pycache__/
+_to_delete/
+
+# Agent working notes: kept locally, not published
+AGENTS.md
+
+# Backup of the git history before 2026-12-18
+_history_backup/
+
+# fontconfig cache markers and temp files
+.uuid
+.uuid.TMP-*
+*.tmp

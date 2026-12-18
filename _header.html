@@ -1,0 +1,187 @@
+<script>
+// ── Landing language (before-paint) ───────────────────
+// The home page follows the visitor's last-read language, or else the browser's
+// first language (zh* → Chinese home page); every page remembers its language.
+(function () {
+  var page = location.pathname.split('/').pop() || 'index.html';
+  var lang = page.indexOf('-zh') !== -1 ? 'zh' : 'en';
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  if (page === 'index.html') {
+    var first = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+    var wanted = saved || (/^zh/i.test(first) ? 'zh' : 'en');
+    if (wanted === 'zh') {
+      location.replace('index-zh.html' + location.search + location.hash);
+      return;
+    }
+  }
+  try { localStorage.setItem('lang', lang); } catch (e) {}
+})();
+</script>
+
+<script>
+// ── Theme (before-paint) ──────────────────────────────
+(function () {
+  // Manual choice lasts for this visit only; otherwise follow the clock (07:00-19:00 = light)
+  var t = sessionStorage.getItem('theme');
+  if (t !== 'light' && t !== 'dark') {
+    var h = new Date().getHours();
+    t = (h >= 7 && h < 19) ? 'light' : 'dark';
+  }
+  document.documentElement.setAttribute('data-theme', t);
+  var fs = localStorage.getItem('fontsize') || 'medium';
+  document.documentElement.setAttribute('data-fontsize', fs);
+})();
+</script>
+
+<script>
+// ── Lang helpers ──────────────────────────────────────
+function isZhPage() {
+  var page = location.pathname.split('/').pop() || '';
+  return page.indexOf('-zh') !== -1;
+}
+function getLang() { return isZhPage() ? 'zh' : 'en'; }
+
+// Page pairs: en ↔ zh
+var PAGE_PAIRS = {
+  'about.html':       'about-zh.html',
+  'about-zh.html':    'about.html',
+  'research.html':    'research-zh.html',
+  'research-zh.html': 'research.html',
+  'teach.html':       'teach-zh.html',
+  'teach-zh.html':    'teach.html',
+  'projects.html':    'projects-zh.html',
+  'projects-zh.html': 'projects.html',
+  'extension.html':    'extension-zh.html',
+  'extension-zh.html': 'extension.html',
+  'index.html':       'index-zh.html',
+  'index-zh.html':    'index.html',
+};
+
+function toggleLangGlobal() {
+  var page = location.pathname.split('/').pop() || 'index.html';
+  if (!page.endsWith('.html')) page = page + '.html';
+  try { localStorage.setItem('lang', getLang() === 'zh' ? 'en' : 'zh'); } catch (e) {}
+  var target = PAGE_PAIRS[page];
+  if (target && target !== page) {
+    location.href = target;
+    return;
+  }
+  applyLangGlobal();
+}
+
+function applyLangGlobal() {
+  var lang = getLang();
+  var btn = document.getElementById('globalLangToggle');
+  if (btn) btn.textContent = lang === 'en' ? '中' : 'Eng';
+
+  // data-en / data-zh elements (landing page)
+  document.querySelectorAll('[data-en][data-zh]').forEach(function (el) {
+    var val = el.getAttribute('data-' + lang);
+    if (!val) return;
+    if (el.tagName === 'A' || el.tagName === 'BUTTON' || el.tagName === 'SPAN') {
+      el.textContent = val;
+    } else {
+      el.innerHTML = val;
+    }
+  });
+
+  // Navbar brand (site title + link)
+  var brand = document.querySelector('.navbar-title') || document.querySelector('.navbar-brand');
+  if (brand) {
+    brand.textContent = lang === 'zh' ? '劉' : 'Liou';
+    var brandLink = brand.closest('a') || (brand.tagName === 'A' ? brand : null);
+    if (brandLink) brandLink.setAttribute('href', lang === 'zh' ? 'index-zh.html' : 'index.html');
+  }
+
+  // Navbar links — keyed by href filename (reliable)
+  var NAVBAR_ZH = {
+    'about.html':    { href: 'about-zh.html',    text: '關於' },
+    'research.html': { href: 'research-zh.html',  text: '研究' },
+    'teach.html':    { href: 'teach-zh.html',     text: '教學' },
+    'projects.html': { href: 'projects-zh.html',  text: '計畫' },
+    'extension.html': { href: 'extension-zh.html', text: '延伸應用' },
+    'cv_metrics.pdf': { href: 'cv_zh_metrics.pdf', text: '履歷' },
+  };
+  var NAVBAR_EN = {
+    'about-zh.html':    { href: 'about.html',    text: 'About' },
+    'research-zh.html': { href: 'research.html', text: 'Research' },
+    'teach-zh.html':    { href: 'teach.html',    text: 'Teaching' },
+    'projects-zh.html': { href: 'projects.html', text: 'Projects' },
+    'extension-zh.html': { href: 'extension.html', text: 'Extension' },
+    'cv_zh_metrics.pdf': { href: 'cv_metrics.pdf', text: 'CV' },
+  };
+  var navTable = lang === 'zh' ? NAVBAR_ZH : NAVBAR_EN;
+  var currentPage = window.location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('.navbar .nav-link').forEach(function (el) {
+    var href = el.getAttribute('href') || '';
+    var base = href.split('/').pop().split('?')[0].split('#')[0];
+    var entry = navTable[base];
+    if (entry) {
+      el.setAttribute('href', href.replace(base, entry.href));
+      el.textContent = entry.text;
+      if (base === currentPage || entry.href === currentPage) {
+        el.classList.add('active');
+        el.setAttribute('aria-current', 'page');
+      } else {
+        el.classList.remove('active');
+        el.removeAttribute('aria-current');
+      }
+    }
+  });
+}
+
+// ── Boot ──────────────────────────────────────────────
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.createElement('button');
+  btn.id = 'globalLangToggle';
+  btn.className = 'global-lang-toggle';
+  btn.onclick = toggleLangGlobal;
+  btn.textContent = getLang() === 'en' ? '中' : 'Eng';
+
+  // Theme toggle button
+  var themeBtn = document.createElement('button');
+  themeBtn.id = 'themeToggleBtn';
+  themeBtn.className = 'navbar-icon-btn';
+  var currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
+  themeBtn.textContent = currentTheme === 'dark' ? '☀' : '☾';
+  themeBtn.onclick = function () {
+    var t = document.documentElement.getAttribute('data-theme') || 'light';
+    var next = t === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    sessionStorage.setItem('theme', next);
+    themeBtn.textContent = next === 'dark' ? '☀' : '☾';
+  };
+
+  btn.className = 'navbar-icon-btn global-lang-toggle';
+
+  // Group the buttons at the right end of the navbar
+  var wrap = document.createElement('div');
+  wrap.className = 'navbar-btn-group';
+  // Font size toggle button
+  var FS_ORDER = ['small', 'medium', 'large'];
+  var FS_LABEL = { small: 'A-', medium: 'A', large: 'A+' };
+  var fontBtn = document.createElement('button');
+  fontBtn.id = 'fontSizeBtn';
+  fontBtn.className = 'navbar-icon-btn';
+  fontBtn.title = 'Font size';
+  var currentFS = document.documentElement.getAttribute('data-fontsize') || 'medium';
+  fontBtn.textContent = FS_LABEL[currentFS];
+  fontBtn.onclick = function () {
+    var cur = document.documentElement.getAttribute('data-fontsize') || 'medium';
+    var next = FS_ORDER[(FS_ORDER.indexOf(cur) + 1) % FS_ORDER.length];
+    document.documentElement.setAttribute('data-fontsize', next);
+    localStorage.setItem('fontsize', next);
+    fontBtn.textContent = FS_LABEL[next];
+  };
+
+  wrap.appendChild(btn);
+  wrap.appendChild(fontBtn);
+  wrap.appendChild(themeBtn);
+
+  var navbar = document.querySelector('.navbar-container');
+  if (navbar) navbar.appendChild(wrap);
+
+  applyLangGlobal();
+});
+</script>

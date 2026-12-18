@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-TW" xml:lang="zh-TW"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>教學 – Yu-You Liou 劉昱佑</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<link href="./icon.png" rel="icon" type="image/png">
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-445b8638c3d06994fee0907d791121c4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "language": {
+    "search-no-results-text": "沒有結果",
+    "search-matching-documents-text": "符合的文件",
+    "search-copy-link-title": "複製搜尋連結",
+    "search-hide-matches-text": "隱藏其他符合的結果",
+    "search-more-match-text": "更多符合結果",
+    "search-more-matches-text": "更多符合結果",
+    "search-clear-button-title": "清除",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "送出",
+    "search-label": "搜尋"
+  }
+}</script>
+<script>
+// ── Landing language (before-paint) ───────────────────
+// The home page follows the visitor's last-read language, or else the browser's
+// first language (zh* → Chinese home page); every page remembers its language.
+(function () {
+  var page = location.pathname.split('/').pop() || 'index.html';
+  var lang = page.indexOf('-zh') !== -1 ? 'zh' : 'en';
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  if (page === 'index.html') {
+    var first = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+    var wanted = saved || (/^zh/i.test(first) ? 'zh' : 'en');
+    if (wanted === 'zh') {
+      location.replace('index-zh.html' + location.search + location.hash);
+      return;
+    }
+  }
+  try { localStorage.setItem('lang', lang); } catch (e) {}
+})();
+</script>
+
+<script>
+// ── Theme (before-paint) ──────────────────────────────
+(function () {
+  // Manual choice lasts for this visit only; otherwise follow the clock (07:00-19:00 = light)
+  var t = sessionStorage.getItem('theme');
+  if (t !== 'light' && t !== 'dark') {
+    var h = new Date().getHours();
+    t = (h >= 7 && h < 19) ? 'light' : 'dark';
+  }
+  document.documentElement.setAttribute('data-theme', t);
+  var fs = localStorage.getItem('fontsize') || 'medium';
+  document.documentElement.setAttribute('data-fontsize', fs);
+})();
+</script>
+
+<script>
+// ── Lang helpers ──────────────────────────────────────
+function isZhPage() {
+  var page = location.pathname.split('/').pop() || '';
+  return page.indexOf('-zh') !== -1;
+}
+function getLang() { return isZhPage() ? 'zh' : 'en'; }
+
+// Page pairs: en ↔ zh
+var PAGE_PAIRS = {
+  'about.html':       'about-zh.html',
+  'about-zh.html':    'about.html',
+  'research.html':    'research-zh.html',
+  'research-zh.html': 'research.html',
+  'teach.html':       'teach-zh.html',
+  'teach-zh.html':    'teach.html',
+  'projects.html':    'projects-zh.html',
+  'projects-zh.html': 'projects.html',
+  'extension.html':    'extension-zh.html',
+  'extension-zh.html': 'extension.html',
+  'index.html':       'index-zh.html',
+  'index-zh.html':    'index.html',
+};
+
+function toggleLangGlobal() {
+  var page = location.pathname.split('/').pop() || 'index.html';
+  if (!page.endsWith('.html')) page = page + '.html';
+  try { localStorage.setItem('lang', getLang() === 'zh' ? 'en' : 'zh'); } catch (e) {}
+  var target = PAGE_PAIRS[page];
+  if (target && target !== page) {
+    location.href = target;
+    return;
+  }
+  applyLangGlobal();
+}
+
+function applyLangGlobal() {
+  var lang = getLang();
+  var btn = document.getElementById('globalLangToggle');
+  if (btn) btn.textContent = lang === 'en' ? '中' : 'Eng';
+
+  // data-en / data-zh elements (landing page)
+  document.querySelectorAll('[data-en][data-zh]').forEach(function (el) {
+    var val = el.getAttribute('data-' + lang);
+    if (!val) return;
+    if (el.tagName === 'A' || el.tagName === 'BUTTON' || el.tagName === 'SPAN') {
+      el.textContent = val;
+    } else {
+      el.innerHTML = val;
+    }
+  });
+
+  // Navbar brand (site title + link)
+  var brand = document.querySelector('.navbar-title') || document.querySelector('.navbar-brand');
+  if (brand) {
+    brand.textContent = lang === 'zh' ? '劉' : 'Liou';
+    var brandLink = brand.closest('a') || (brand.tagName === 'A' ? brand : null);
+    if (brandLink) brandLink.setAttribute('href', lang === 'zh' ? 'index-zh.html' : 'index.html');
+  }
+
+  // Navbar links — keyed by href filename (reliable)
+  var NAVBAR_ZH = {
+    'about.html':    { href: 'about-zh.html',    text: '關於' },
+    'research.html': { href: 'research-zh.html',  text: '研究' },
+    'teach.html':    { href: 'teach-zh.html',     text: '教學' },
+    'projects.html': { href: 'projects-zh.html',  text: '計畫' },
+    'extension.html': { href: 'extension-zh.html', text: '延伸應用' },
+    'cv_metrics.pdf': { href: 'cv_zh_metrics.pdf', text: '履歷' },
+  };
+  var NAVBAR_EN = {
+    'about-zh.html':    { href: 'about.html',    text: 'About' },
+    'research-zh.html': { href: 'research.html', text: 'Research' },
+    'teach-zh.html':    { href: 'teach.html',    text: 'Teaching' },
+    'projects-zh.html': { href: 'projects.html', text: 'Projects' },
+    'extension-zh.html': { href: 'extension.html', text: 'Extension' },
+    'cv_zh_metrics.pdf': { href: 'cv_metrics.pdf', text: 'CV' },
+  };
+  var navTable = lang === 'zh' ? NAVBAR_ZH : NAVBAR_EN;
+  var currentPage = window.location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('.navbar .nav-link').forEach(function (el) {
+    var href = el.getAttribute('href') || '';
+    var base = href.split('/').pop().split('?')[0].split('#')[0];
+    var entry = navTable[base];
+    if (entry) {
+      el.setAttribute('href', href.replace(base, entry.href));
+      el.textContent = entry.text;
+      if (base === currentPage || entry.href === currentPage) {
+        el.classList.add('active');
+        el.setAttribute('aria-current', 'page');
+      } else {
+        el.classList.remove('active');
+        el.removeAttribute('aria-current');
+      }
+    }
+  });
+}
+
+// ── Boot ──────────────────────────────────────────────
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.createElement('button');
+  btn.id = 'globalLangToggle';
+  btn.className = 'global-lang-toggle';
+  btn.onclick = toggleLangGlobal;
+  btn.textContent = getLang() === 'en' ? '中' : 'Eng';
+
+  // Theme toggle button
+  var themeBtn = document.createElement('button');
+  themeBtn.id = 'themeToggleBtn';
+  themeBtn.className = 'navbar-icon-btn';
+  var currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
+  themeBtn.textContent = currentTheme === 'dark' ? '☀' : '☾';
+  themeBtn.onclick = function () {
+    var t = document.documentElement.getAttribute('data-theme') || 'light';
+    var next = t === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    sessionStorage.setItem('theme', next);
+    themeBtn.textContent = next === 'dark' ? '☀' : '☾';
+  };
+
+  btn.className = 'navbar-icon-btn global-lang-toggle';
+
+  // Group the buttons at the right end of the navbar
+  var wrap = document.createElement('div');
+  wrap.className = 'navbar-btn-group';
+  // Font size toggle button
+  var FS_ORDER = ['small', 'medium', 'large'];
+  var FS_LABEL = { small: 'A-', medium: 'A', large: 'A+' };
+  var fontBtn = document.createElement('button');
+  fontBtn.id = 'fontSizeBtn';
+  fontBtn.className = 'navbar-icon-btn';
+  fontBtn.title = 'Font size';
+  var currentFS = document.documentElement.getAttribute('data-fontsize') || 'medium';
+  fontBtn.textContent = FS_LABEL[currentFS];
+  fontBtn.onclick = function () {
+    var cur = document.documentElement.getAttribute('data-fontsize') || 'medium';
+    var next = FS_ORDER[(FS_ORDER.indexOf(cur) + 1) % FS_ORDER.length];
+    document.documentElement.setAttribute('data-fontsize', next);
+    localStorage.setItem('fontsize', next);
+    fontBtn.textContent = FS_LABEL[next];
+  };
+
+  wrap.appendChild(btn);
+  wrap.appendChild(fontBtn);
+  wrap.appendChild(themeBtn);
+
+  var navbar = document.querySelector('.navbar-container');
+  if (navbar) navbar.appendChild(wrap);
+
+  applyLangGlobal();
+});
+</script>
+
+
+<link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="教學 – Yu-You Liou 劉昱佑">
+<meta property="og:description" content="Yu-You Liou (劉昱佑) — Ph.D.&nbsp;Candidate at National Taiwan University and Adjunct Lecturer at Shih Chien University. Research in environmental economics and natural resource management, transportation economics and traffic safety, agricultural economics, land and housing markets, and applied microeconometrics and causal inference.">
+<meta property="og:image" content="https://yyliou.github.io/pic.png">
+<meta property="og:site_name" content="Yu-You Liou 劉昱佑">
+<meta property="og:image:height" content="728">
+<meta property="og:image:width" content="728">
+<meta name="twitter:title" content="教學 – Yu-You Liou 劉昱佑">
+<meta name="twitter:description" content="Yu-You Liou (劉昱佑) — Ph.D.&nbsp;Candidate at National Taiwan University and Adjunct Lecturer at Shih Chien University. Research in environmental economics and natural resource management, transportation economics and traffic safety, agricultural economics, land and housing markets, and applied microeconometrics and causal inference.">
+<meta name="twitter:image" content="https://yyliou.github.io/pic.png">
+<meta name="twitter:image-height" content="728">
+<meta name="twitter:image-width" content="728">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Liou</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="切換導航列" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./teach.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://yyliou.github.io/yyliou/cv/cv_metrics.pdf" target="_blank"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">教學</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="bib-stats">
+  <div class="bib-stat">
+    <div class="bib-label">總學分數</div>
+    <div class="bib-number" data-target="22" data-decimals="0">0</div>
+  </div>
+  <div class="bib-stat">
+    <div class="bib-label">修課人次</div>
+    <div class="bib-number" data-target="513" data-decimals="0">0</div>
+  </div>
+  <div class="bib-stat">
+    <div class="bib-label">教學評量</div>
+    <div class="bib-number" data-target="4.6" data-decimals="1">0.0</div>
+  </div>
+</div>
+<div class="bib-stats-note"><em>註</em>：教學評量為所有授課課程之平均，滿分為 5 分，四捨五入至小數點後一位。</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const counters = document.querySelectorAll('.bib-number');
+  const duration = 1000;
+  counters.forEach(function (el) {
+    const target = parseFloat(el.getAttribute('data-target'));
+    const decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+    const start = performance.now();
+    function step(now) {
+      const elapsed = now - start;
+      const progress = Math.min(elapsed / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = (eased * target).toFixed(decimals);
+      if (progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  });
+});
+</script>
+<section id="實踐大學" class="level2">
+<h2 class="anchored" data-anchor-id="實踐大學">實踐大學</h2>
+<p><strong>兼任講師 — 國際企業英語學士學位學程</strong></p>
+<div class="paper-entry">
+<div class="paper-title">
+<p>統計學 (1) &amp; (2)</p>
+</div>
+<div class="paper-meta">
+<p>大學部，2 學分；上學期：113學年、114學年、115學年；下學期：113學年、114學年、115學年</p>
+</div>
+<div class="paper-desc">
+<p>兩學期的統計學基礎課程，涵蓋敘述統計、機率，以及假設檢定、迴歸與變異數分析等統計推論方法。每週以觀念講授搭配實作練習進行。</p>
+</div>
+</div>
+<div class="paper-entry">
+<div class="paper-title">
+<p>程式設計應用</p>
+</div>
+<div class="paper-meta">
+<p>大學部，2 學分；下學期：112學年、113學年、114學年、115學年</p>
+</div>
+<div class="paper-desc">
+<p>以 R 為主的程式設計入門課程，著重將商業與資料問題轉化為可執行的程式，並透過每週課堂實作累積經驗。</p>
+</div>
+</div>
+<div class="paper-entry">
+<div class="paper-title">
+<p>數據分析</p>
+</div>
+<div class="paper-meta">
+<p>大學部，2 學分；上學期：113學年、114學年、115學年</p>
+</div>
+<div class="paper-desc">
+<p>以現代 R 生態系為核心的實務資料分析課程，著重以 <code>ggplot2</code> 與圖形文法（grammar of graphics）進行資料視覺化，將分析結果轉化為清楚的視覺敘事。</p>
+</div>
+</div>
+</section>
+<section id="國立臺灣大學" class="level2">
+<h2 class="anchored" data-anchor-id="國立臺灣大學">國立臺灣大學</h2>
+<p><strong>教學助理 — 農業經濟學系</strong></p>
+<div class="paper-entry">
+<div class="paper-title">
+<p>農業政策與績效評估</p>
+</div>
+<div class="paper-meta">
+<p>碩士在職專班，3 學分；112學年下學期、115學年下學期（<a href="https://sites.google.com/view/hh-chang">張宏浩</a>教授、<a href="https://www.agec.ntu.edu.tw/zh_tw/teacher/teacher1/%E9%99%B3%E9%83%81%E8%95%99-39134296">陳郁蕙</a>教授合授）</p>
+</div>
+</div>
+<div class="paper-entry">
+<div class="paper-title">
+<p>農業法規甲</p>
+</div>
+<div class="paper-meta">
+<p>大學部，3 學分；110學年下學期（<a href="https://scholars.lib.ntu.edu.tw/entities/person/ae4b2436-2f6a-46bd-a71c-774f93e52ea8">陳政位</a>副教授）</p>
+</div>
+</div>
+<div class="paper-entry">
+<div class="paper-title">
+<p>數量方法</p>
+</div>
+<div class="paper-meta">
+<p>碩士國際專班，3 學分；108學年下學期（<a href="https://sites.google.com/view/hh-chang">張宏浩</a>教授；全英語授課）</p>
+</div>
+</div>
+</section>
+<section id="學生匿名回饋" class="level2">
+<h2 class="anchored" data-anchor-id="學生匿名回饋">學生匿名回饋</h2>
+<div class="fb-filters" role="group" aria-label="依課程篩選意見">
+<button type="button" class="fb-chip is-active" data-filter="featured" aria-pressed="true">精選</button>
+<button type="button" class="fb-chip" data-filter="stat" aria-pressed="false">統計學 (1) &amp; (2)（17）</button>
+<button type="button" class="fb-chip" data-filter="pa" aria-pressed="false">程式設計應用（20）</button>
+<button type="button" class="fb-chip" data-filter="da" aria-pressed="false">數據分析（17）</button>
+<button type="button" class="fb-chip" data-filter="all" aria-pressed="false">全部（54）</button>
+</div>
+<div class="fb-grid">
+<div class="fb-card" data-course="stat">
+<blockquote class="blockquote">
+<p>學會如何解讀數據並進行基本的統計推論、理解統計在日常生活與各領域中的應用，例如問卷分析與數據判讀。</p>
+</blockquote>
+<div class="fb-meta">
+<p>統計學 (2) · 114學年下學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="stat">
+<blockquote class="blockquote">
+<p>雖然課程內容有難度，但定期的作業幫助我複習教材，非常有幫助。</p>
+</blockquote>
+<div class="fb-meta">
+<p>統計學 (2) · 114學年下學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="stat">
+<blockquote class="blockquote">
+<p>只要我們有不懂的地方，老師總是會幫我們。</p>
+</blockquote>
+<div class="fb-meta">
+<p>統計學 (2) · 114學年下學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="stat">
+<blockquote class="blockquote">
+<p>老師人很好，上課氛圍很輕鬆愉快。</p>
+</blockquote>
+<div class="fb-meta">
+<p>統計學 (1) · 114學年上學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="stat">
+<blockquote class="blockquote">
+<p>老師人很好，只要有人聽不懂，他都會馬上過來幫忙。</p>
+</blockquote>
+<div class="fb-meta">
+<p>統計學 (1) · 114學年上學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="stat">
+<blockquote class="blockquote">
+<p>每次課後都有作業，透過作業能夠複習課堂內容，覺得很好。</p>
+</blockquote>
+<div class="fb-meta">
+<p>統計學 (1) · 114學年上學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="stat">
+<blockquote class="blockquote">
+<p>老師不管是在解題範例上或者是回答問題，都可以很好的解答。</p>
+</blockquote>
+<div class="fb-meta">
+<p>統計學 (2) · 113學年下學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="stat" data-featured="true">
+<blockquote class="blockquote">
+<p>這學期的課比上學期難一些，但老師盡全力在我們需要的地方提供協助。我必須說老師很厲害，對自己的專業也很熟悉。</p>
+</blockquote>
+<div class="fb-meta">
+<p>統計學 (2) · 113學年下學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="stat" data-featured="true">
+<blockquote class="blockquote">
+<p>這不是一門輕鬆的課，但我學到很多，對這門課的看法也改觀了，而且是往好的方向。</p>
+</blockquote>
+<div class="fb-meta">
+<p>統計學 (2) · 113學年下學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="stat">
+<blockquote class="blockquote">
+<p>老師用的投影片都有完整的說明，所以很容易理解。</p>
+</blockquote>
+<div class="fb-meta">
+<p>統計學 (2) · 113學年下學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="stat">
+<blockquote class="blockquote">
+<p>老師講得仔細。</p>
+</blockquote>
+<div class="fb-meta">
+<p>統計學 (2) · 113學年下學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="stat">
+<blockquote class="blockquote">
+<p>幫助學生邏輯思考。</p>
+</blockquote>
+<div class="fb-meta">
+<p>統計學 (2) · 113學年下學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="stat">
+<blockquote class="blockquote">
+<p>老師很用心地在講解。</p>
+</blockquote>
+<div class="fb-meta">
+<p>統計學 (2) · 113學年下學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="stat">
+<blockquote class="blockquote">
+<p>讓我能夠在未來評斷數字準確時更有把握，也更知道要如何運用統計去算出正確的機率。</p>
+</blockquote>
+<div class="fb-meta">
+<p>統計學 (1) · 113學年上學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="stat">
+<blockquote class="blockquote">
+<p>向老師詢問相關的問題，可以獲得清楚和容易瞭解的解答。</p>
+</blockquote>
+<div class="fb-meta">
+<p>統計學 (1) · 113學年上學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="stat">
+<blockquote class="blockquote">
+<p>老師講課聲音宏亮又清楚，會用簡單的語言和詞彙跟學生溝通。</p>
+</blockquote>
+<div class="fb-meta">
+<p>統計學 (1) · 113學年上學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="stat">
+<blockquote class="blockquote">
+<p>很棒的課。老師會聽我們訴苦、了解我們的困難，也會幫助我們。</p>
+</blockquote>
+<div class="fb-meta">
+<p>統計學 (1) · 113學年上學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>老師幫助我了解 RStudio。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 114學年下學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>老師把每個主題都講解得很好。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 114學年下學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="pa" data-featured="true">
+<blockquote class="blockquote">
+<p>我覺得這門課非常有幫助，尤其在這個 AI 時代，人工智慧正在取代很多事情，也成為我們生活中很重要的一部分。我認為學會寫程式、具備更多與 AI 協作的能力，一定能在許多方面幫助我們建立更穩固的未來職涯。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 114學年下學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>淺顯易懂。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 114學年下學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>可以更加了解程式設計應用在做什麼。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 114學年下學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>每次我在這門課遇到困難，老師都會親自過來幫我。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 114學年下學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>這是唯一一門用電腦上的課，我從中學到很多不同的東西。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 114學年下學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>沒有（需要改進的），老師很棒！</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 114學年下學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="pa" data-featured="true">
+<blockquote class="blockquote">
+<p>這門課的老師是最棒的，根本是傳奇。他很認真，對我們提出過或可能會提出的問題都很有耐心，而且對教學充滿熱情。沒有需要改進的地方。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 114學年下學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>老師教很認真，會即時解決學生問題。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 114學年下學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>老師很有趣幽默，感受得到很認真投入教學。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 114學年下學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>老師提供了所有教材，而且都很容易理解。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 113學年下學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>我認為老師教學相當細心，在學生有問題的時候也可以及時給予回應。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 113學年下學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>老師上課的教法很有趣，也很好懂。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 113學年下學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>老師能回答所有需要解答的問題，只要有人請教，都會提供協助。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 113學年下學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>讓我可以更知道如何運用程式製造生活中的便利。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 113學年下學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>沒有（需要改進的），超讚！</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 113學年下學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>老師教學很有熱誠，很熱心教導不會的同學。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 113學年下學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>了解如何用 R 來統計和蒐集資料，雖然比 Excel 還難，但是學會之後才發現其實不難。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 112學年下學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="pa">
+<blockquote class="blockquote">
+<p>可以學習到更多電腦運用的知識。</p>
+</blockquote>
+<div class="fb-meta">
+<p>程式設計應用 · 112學年下學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="da" data-featured="true">
+<blockquote class="blockquote">
+<p>這門課影響我最深的，是把理論概念實際應用出來。透過真實世界的案例，我看到課程內容在課本之外如何運作，這大幅提升了我的投入程度，也讓我記得更牢。</p>
+</blockquote>
+<div class="fb-meta">
+<p>數據分析 · 114學年上學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="da">
+<blockquote class="blockquote">
+<p>（課程內容）皆很有幫助，老師很棒。</p>
+</blockquote>
+<div class="fb-meta">
+<p>數據分析 · 114學年上學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="da">
+<blockquote class="blockquote">
+<p>對於數據及 R code 有更深入的了解。</p>
+</blockquote>
+<div class="fb-meta">
+<p>數據分析 · 114學年上學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="da">
+<blockquote class="blockquote">
+<p>老師很擅長他所教的東西，也非常熟悉。他會隨時告訴我們課程的各項最新消息，每件事都解釋得很好、很清楚。</p>
+</blockquote>
+<div class="fb-meta">
+<p>數據分析 · 114學年上學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="da" data-featured="true">
+<blockquote class="blockquote">
+<p>我覺得每位老師都有自己的教學方式，但我最喜歡的是這位老師會把困難的內容變得簡單。這樣比較有幫助，也讓我學得更好。老師的英文也很好，我沒有什麼可挑剔的。</p>
+</blockquote>
+<div class="fb-meta">
+<p>數據分析 · 114學年上學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="da">
+<blockquote class="blockquote">
+<p>知道如何帶入公式得出結果，教學內容也是相當細緻，很好理解。</p>
+</blockquote>
+<div class="fb-meta">
+<p>數據分析 · 114學年上學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="da">
+<blockquote class="blockquote">
+<p>讓我對各項數據的分析有進一步的理解。老師授課也認真。</p>
+</blockquote>
+<div class="fb-meta">
+<p>數據分析 · 114學年上學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="da">
+<blockquote class="blockquote">
+<p>在這門課程裡面真的知道了數據分析可以帶來更多有系統的分析，讓每一項數據都能夠被清楚地解釋出來，但是同樣的也需要花較多的時間去理解每一個數據以及 code 的產生。</p>
+</blockquote>
+<div class="fb-meta">
+<p>數據分析 · 114學年上學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="da">
+<blockquote class="blockquote">
+<p>老師把所有資料都放在 TronClass 上，學生寫程式遇到困難時也會協助。</p>
+</blockquote>
+<div class="fb-meta">
+<p>數據分析 · 114學年上學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="da">
+<blockquote class="blockquote">
+<p>老師在各方面都非常幫忙，很能體諒學生，也真心希望我們成功。</p>
+</blockquote>
+<div class="fb-meta">
+<p>數據分析 · 114學年上學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="da">
+<blockquote class="blockquote">
+<p>這門課進行得很順利，我想不到有什麼需要改進的地方，不過也許有些地方是我沒注意到的。</p>
+</blockquote>
+<div class="fb-meta">
+<p>數據分析 · 114學年上學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="da">
+<blockquote class="blockquote">
+<p>我覺得老師教學非常的清楚，也會因為同學可能沒有聽懂，給予其他更詳細的說明讓學生理解。</p>
+</blockquote>
+<div class="fb-meta">
+<p>數據分析 · 114學年上學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="da">
+<blockquote class="blockquote">
+<p>非常棒的老師，我修過他的每一門課都很順利。</p>
+</blockquote>
+<div class="fb-meta">
+<p>數據分析 · 114學年上學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="da">
+<blockquote class="blockquote">
+<p>了解到如何去運用數據分析。</p>
+</blockquote>
+<div class="fb-meta">
+<p>數據分析 · 113學年上學期</p>
+</div>
+</div>
+<div class="fb-card" data-course="da">
+<blockquote class="blockquote">
+<p>這門課最有用的部分，是老師對報告給的回饋。</p>
+</blockquote>
+<div class="fb-meta">
+<p>數據分析 · 113學年上學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="da">
+<blockquote class="blockquote">
+<p>每隔一段時間就要上台報告，我覺得這能幫助我們更了解這門課的內容。</p>
+</blockquote>
+<div class="fb-meta">
+<p>數據分析 · 113學年上學期 · <span class="fb-tag">譯自英文</span></p>
+</div>
+</div>
+<div class="fb-card" data-course="da">
+<blockquote class="blockquote">
+<p>老師每次講課其實都很用心！很棒！</p>
+</blockquote>
+<div class="fb-meta">
+<p>數據分析 · 113學年上學期</p>
+</div>
+</div>
+</div>
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.fb-chip');
+  var cards = document.querySelectorAll('.fb-card');
+
+  function belongs(card, filter) {
+    if (filter === 'all') return true;
+    if (filter === 'featured') return card.hasAttribute('data-featured');
+    return card.getAttribute('data-course') === filter;
+  }
+
+  function showComments(filter) {
+    cards.forEach(function (card) { card.hidden = !belongs(card, filter); });
+    buttons.forEach(function (button) {
+      var selected = button.getAttribute('data-filter') === filter;
+      button.classList.toggle('is-active', selected);
+      button.setAttribute('aria-pressed', String(selected));
+    });
+  }
+
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () { showComments(button.getAttribute('data-filter')); });
+  });
+  showComments('featured');
+})();
+</script>
+
+
+</section>
+
+</main> <!-- /main -->
+<footer class="site-footer">
+  <div class="site-footer-inner">
+
+    <div class="site-footer-about">
+      <p class="site-footer-name" data-en="Yu-You Liou" data-zh="劉昱佑">Yu-You Liou</p>
+      <p class="site-footer-id" data-en="Ph.D. Candidate, National Taiwan University" data-zh="國立臺灣大學農業經濟學系博士候選人">Ph.D. Candidate, National Taiwan University</p>
+      <p class="site-footer-id" data-en="Adjunct Lecturer, Shih Chien University" data-zh="實踐大學國際企業英語學士學位學程兼任講師">Adjunct Lecturer, Shih Chien University</p>
+      <div class="site-footer-contact">
+        <p class="site-footer-id"><a href="mailto:d10627008@ntu.edu.tw">d10627008@ntu.edu.tw</a></p>
+        <p class="site-footer-id" data-en="No. 1, Sec. 4, Roosevelt Rd., Taipei 106319, Taiwan" data-zh="106319 臺北市羅斯福路四段一號">No. 1, Sec. 4, Roosevelt Rd., Taipei 106319, Taiwan</p>
+      </div>
+    </div>
+
+    <div class="site-footer-col">
+      <p class="footer-heading" data-en="Pages" data-zh="頁面">Pages</p>
+      <div class="site-footer-links">
+        <a href="about.html" data-page="" data-en="About" data-zh="關於">About</a>
+        <a href="research.html" data-page="" data-en="Research" data-zh="研究">Research</a>
+        <a href="teach.html" data-page="" data-en="Teaching" data-zh="教學">Teaching</a>
+      </div>
+    </div>
+
+    <div class="site-footer-col">
+      <p class="footer-heading" data-en="Elsewhere" data-zh="連結">Elsewhere</p>
+      <div class="site-footer-links">
+        <a href="https://yyliou.github.io/yyliou/cv/cv_metrics.pdf" data-href-zh="https://yyliou.github.io/yyliou/cv/cv_zh_metrics.pdf" target="_blank" rel="noopener" data-en="Curriculum Vitae" data-zh="履歷">Curriculum Vitae</a>
+        <a href="https://scholar.google.com/citations?user=PXyiL0oAAAAJ&amp;hl=en" data-href-zh="https://scholar.google.com/citations?user=PXyiL0oAAAAJ&amp;hl=zh-TW" target="_blank" rel="noopener" data-en="Google Scholar" data-zh="Google 學術">Google Scholar</a>
+        <a href="https://www.researchgate.net/profile/Yu-You-Liou/research" target="_blank" rel="noopener" data-en="ResearchGate" data-zh="ResearchGate">ResearchGate</a>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="site-footer-legal" data-en="© <span class=&quot;footer-year&quot;></span> Yu-You Liou &nbsp;·&nbsp; Built with <a href=&quot;https://quarto.org&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>Quarto</a> &nbsp;·&nbsp; Set in <a href=&quot;https://github.com/ButTaiwan/genwan-font&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>源雲明體 GenWanMin</a>, an open-source typeface under the SIL Open Font License 1.1" data-zh="© <span class=&quot;footer-year&quot;></span> 劉昱佑 &nbsp;·&nbsp; 以 <a href=&quot;https://quarto.org&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>Quarto</a> 製作 &nbsp;·&nbsp; 字體採用開源字型 <a href=&quot;https://github.com/ButTaiwan/genwan-font&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>源雲明體 GenWanMin</a>（SIL 開放字型授權 1.1）">
+    © <span class="footer-year"></span> Yu-You Liou &nbsp;·&nbsp; Built with <a href="https://quarto.org" target="_blank" rel="noopener">Quarto</a> &nbsp;·&nbsp; Set in <a href="https://github.com/ButTaiwan/genwan-font" target="_blank" rel="noopener">源雲明體 GenWanMin</a>, an open-source typeface under the SIL Open Font License 1.1
+  </p>
+</footer>
+
+<script>
+// ── Site footer: hide on landing, fill year, fix zh page links ──
+(function () {
+  function initFooter() {
+    var footer = document.querySelector('.site-footer');
+    if (!footer) return;
+
+    // Landing page already has its own footer — don't duplicate
+    if (document.querySelector('.landing')) {
+      footer.style.display = 'none';
+      return;
+    }
+
+    // Auto-updating copyright year
+    var y = String(new Date().getFullYear());
+    footer.querySelectorAll('.footer-year').forEach(function (el) { el.textContent = y; });
+
+    // On Chinese pages, point internal page links to their -zh version
+    var page = location.pathname.split('/').pop() || '';
+    if (page.indexOf('-zh') !== -1) {
+      footer.querySelectorAll('a[data-page]').forEach(function (a) {
+        var href = a.getAttribute('href') || '';
+        if (href.indexOf('-zh') === -1) {
+          setHref(a, href.replace('.html', '-zh.html'));
+        }
+      });
+      // External links with a Chinese variant (e.g. CV)
+      footer.querySelectorAll('a[data-href-zh]').forEach(function (a) {
+        setHref(a, a.getAttribute('data-href-zh'));
+      });
+    }
+  }
+
+  // quarto-nav.js keeps each link's first href in data-original-href, and Quarto's
+  // external-link pass later puts that copy back, so a new href goes to both.
+  function setHref(a, href) {
+    a.setAttribute('href', href);
+    a.dataset.originalHref = href;
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initFooter);
+  } else {
+    initFooter();
+  }
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "已複製");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "已複製");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("^https?://yyliou[.]github[.]io/?(?:[A-Za-z0-9_-]+[.]html)?(?:[?#].*)?$");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

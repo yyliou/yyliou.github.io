@@ -1,0 +1,325 @@
+---
+title: "Projects"
+---
+
+## Research Projects
+
+**Research Assistant — Department of Agricultural Economics, National Taiwan University**
+
+::::: paper-entry
+::: paper-title
+25\. Adaptation of Food and Agricultural System to Net Zero Policies (IV)
+:::
+
+::: paper-meta
+Jan–Mar 2027 · National Science and Technology Council · NSTC115-2119-M002-008
+:::
+
+::: paper-links
+[GRB](https://www.grb.gov.tw/search/planDetail?id=19256037){.paper-btn}
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+24\. The Effect of Onshore Wind Turbines on Farm Economics — the Case of Taiwan
+:::
+
+::: paper-meta
+Jan–Mar 2027 · National Science and Technology Council · NSTC115-2410-H002-196
+:::
+
+::: paper-links
+[GRB](https://www.grb.gov.tw/search/planDetail?id=19560070){.paper-btn}
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+23\. Strategies for Promoting the Net-Zero Transition of Organic Agriculture in the Hualien–Taitung Region
+:::
+
+::: paper-meta
+Sep–Dec 2026, Jan–Mar 2027 · Agriculture and Food Agency, Ministry of Agriculture
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+22\. Market Competition and Regulation of Professional Services — A Retrospective and Prospective Analysis of Lawyers, Accountants, Architects, and Engineers
+:::
+
+::: paper-meta
+Jan–Aug 2026 · Fair Trade Commission · FTC-115-G01
+:::
+
+::: paper-links
+[GRB](https://www.grb.gov.tw/search/planDetail?id=19168952){.paper-btn}
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+21\. Enhancement of the Greenhouse Gas Voluntary Reduction System and Capacity Building for Natural Carbon Sinks
+:::
+
+::: paper-meta
+May–Dec 2026 · Climate Change Administration, Ministry of Environment
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+20\. Adaptation of Food and Agricultural System to Net Zero Policies (III)
+:::
+
+::: paper-meta
+Mar 2026 · National Science and Technology Council · NSTC114-2119-M002-014
+:::
+
+::: paper-links
+[GRB](https://www.grb.gov.tw/search/planDetail?id=17692765){.paper-btn}
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+19\. The Impact of Aquavoltaics Policy on Farmland Price — the Case of Taiwan
+:::
+
+::: paper-meta
+Jan–Feb, Apr, Aug–Oct 2026 · National Science and Technology Council · NSTC114-2410-H002-244
+:::
+
+::: paper-links
+[GRB](https://www.grb.gov.tw/search/planDetail?id=17864383){.paper-btn}
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+18\. Policy Cost-Benefit Analysis and Strategic Recommendations for Enhancing Carbon Sink Capacity in Taiwan: A Case Study on Soil-Optimized Agricultural Production Models
+:::
+
+::: paper-meta
+Jul–Dec 2025 · Ministry of Agriculture · 114農科-13.1.1-永-04
+:::
+
+::: paper-links
+[GRB](https://www.grb.gov.tw/search/planDetail?id=18205896){.paper-btn}
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+17\. Applied Analysis of the Farmland Price Index in Response to National Land Planning
+:::
+
+::: paper-meta
+May–Jun 2025 · Ministry of Agriculture · 114農基金-永續-11
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+16\. Adaptation of Food and Agricultural System to Net Zero Policies (II)
+:::
+
+::: paper-meta
+Jan–Mar 2025 · National Science and Technology Council · NSTC113-2119-M002-027
+:::
+
+::: paper-links
+[GRB](https://www.grb.gov.tw/search/planDetail?id=16356859){.paper-btn}
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+15\. Farm Labor Supply in Online Job-Matching Platforms — the Case of Taiwan
+:::
+
+::: paper-meta
+Oct–Dec 2024, Apr–Jun 2025 · National Science and Technology Council · NSTC113-2410-H002-244
+:::
+
+::: paper-links
+[GRB](https://www.grb.gov.tw/search/planDetail?id=16550712){.paper-btn}
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+14\. Establishing a Framework for Ecosystem Services in Organic Agriculture: Value Investigation and Quantification Model for Vegetables and Rice
+:::
+
+::: paper-meta
+Jul–Dec 2024 · Agriculture and Food Agency, Ministry of Agriculture · 113農再-2.2.2-1.5-糧-004
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+13\. Cost Assessments and Policy Suggestions for Carbon-Sink-Increasing Strategies in Taiwan
+:::
+
+::: paper-meta
+May–Jun, Oct–Dec 2024 · Ministry of Agriculture · 113前瞻-18.4.1-永-04
+:::
+
+::: paper-links
+[GRB](https://www.grb.gov.tw/search/planDetail?id=16802633){.paper-btn}
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+12\. Research on Electric Vehicle Industry Policies and Competition Law Regulations
+:::
+
+::: paper-meta
+Jan–Aug 2024 · Fair Trade Commission · FTC-113-G02
+:::
+
+::: paper-links
+[GRB](https://www.grb.gov.tw/search/planDetail?id=16002886){.paper-btn}
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+11\. Economic Evaluation of Circular Economy Using Agricultural By-Products
+:::
+
+::: paper-meta
+Jan–Apr 2024 · Ministry of Science and Technology · MOST110-2621-M002-018-MY3
+:::
+
+::: paper-links
+[GRB](https://www.grb.gov.tw/search/planDetail?id=15427747){.paper-btn}
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+10\. Adaptation of Food and Agricultural System to Net Zero Policies (I)
+:::
+
+::: paper-meta
+Jan–Apr 2024 · National Science and Technology Council · NSTC112-2119-M002-025
+:::
+
+::: paper-links
+[GRB](https://www.grb.gov.tw/search/planDetail?id=15159348){.paper-btn}
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+9\. Cost Assessments and Policy Suggestions for Carbon-Sink-Increasing Strategies in Taiwan
+:::
+
+::: paper-meta
+Oct–Dec 2023 · Council of Agriculture, Executive Yuan · 112前瞻-18.4.1-氣-n4
+:::
+
+::: paper-links
+[GRB](https://www.grb.gov.tw/search/planDetail?id=15522634){.paper-btn}
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+8\. Evaluation and Establishment of Farmland Price Indices for Decision-making on Sustainable Farmland Use
+:::
+
+::: paper-meta
+Oct–Dec 2023 · Council of Agriculture, Executive Yuan · 112農基金-1.1-企-10-(2)
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+7\. University Social Responsibility Program: "Partnership with Yunlin — Deepening Industrial Linkages in Specialty Agricultural Production Areas"
+:::
+
+::: paper-meta
+Aug–Dec 2023 · Ministry of Education · 112L5A001B
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+6\. Economic Analysis of Farm Succession — a Case Study of Taiwan
+:::
+
+::: paper-meta
+Jan–Jul 2023 · Ministry of Science and Technology · MOST111-2410-H002-230
+:::
+
+::: paper-links
+[GRB](https://www.grb.gov.tw/search/planDetail?id=14515711){.paper-btn}
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+5\. Evaluation and Establishment of Farmland Price Indices for Decision Evaluation of Farmland Resources and Sustainable Uses
+:::
+
+::: paper-meta
+Aug–Dec 2022 · Council of Agriculture, Executive Yuan · 111農科-3.1.3-企-Q2(2)
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+4\. Food Accessibility, Market Competition and Housing Prices — Empirical Evidence of Convenience Stores in Taiwan
+:::
+
+::: paper-meta
+Feb–Jul 2022 · Ministry of Science and Technology · MOST110-2410-H002-219
+:::
+
+::: paper-links
+[GRB](https://www.grb.gov.tw/search/planDetail?id=13876061){.paper-btn}
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+3\. Economic Analysis of Farmer Occupational Injury Insurance Program in Taiwan
+:::
+
+::: paper-meta
+Jan–Jul 2021 · Ministry of Science and Technology · MOST109-2410-H002-128
+:::
+
+::: paper-links
+[GRB](https://www.grb.gov.tw/search/planDetail?id=13536427){.paper-btn}
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+2\. Impact of Rural Regeneration Programs on Farm Labor and Leisure Agriculture Participation
+:::
+
+::: paper-meta
+Mar–Jul, Aug–Dec 2020 · Council of Agriculture, Executive Yuan · 109農再-2.1.3-1.3-企-015
+:::
+:::::
+
+::::: paper-entry
+::: paper-title
+1\. Impact of Sharing Economy on Farmland Price in Taiwan
+:::
+
+::: paper-meta
+Jan–Aug 2020 · Ministry of Science and Technology · MOST108-2410-H002-053
+:::
+
+::: paper-links
+[GRB](https://www.grb.gov.tw/search/planDetail?id=13130874){.paper-btn}
+:::
+:::::
