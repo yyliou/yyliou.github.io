@@ -349,18 +349,22 @@ Award: [2025 Doctoral Student Academic Paper Award](https://yyliou.github.io/yyl
 }</code></pre></div>
 <div class="abstract-box media-box"><ul>
 <li><a href="https://cars.tvbs.com.tw/life/330988" target="_blank" rel="noopener">TVBS: Tainan removes the hook-turn and the accident rate falls 20%; Ministry of Transportation warns against over-interpretation</a></li>
+<li><a href="https://news.tvbs.com.tw/life/3244908" target="_blank" rel="noopener">TVBS: Casualties fall nearly 20% after Tainan removes the hook-turn; experts urge site-specific rules</a></li>
+<li><a href="https://udn.com/news/story/6656/9584690" target="_blank" rel="noopener">Economic Daily News (經濟日報): New Power Party’s call to abolish the hook-turn sparks debate; critics say its case runs against public opinion</a></li>
 <li><a href="https://www.mirrormedia.mg/story/20260613edi026" target="_blank" rel="noopener">Mirror Media (鏡週刊): Hook-turn removal trial cuts accidents by 20%; New Power Party criticizes the government response</a></li>
 <li><a href="https://www.ettoday.net/news/20260613/3182661.htm" target="_blank" rel="noopener">ETtoday: Accidents fall sharply in Tainan’s trial removal of the mandatory hook-turn; New Power Party urges the Ministry of Transportation to take notice</a></li>
 <li><a href="https://www.taiwannews.com.tw/en/news/6382187" target="_blank" rel="noopener">Taiwan News: NPP urges government to set timeline for motorcycle left-turn reform</a></li>
 <li><a href="https://news.ltn.com.tw/news/politics/breakingnews/5470256" target="_blank" rel="noopener">Liberty Times Net (自由時報): Full removal of the motorcycle hook-turn under consideration; New Power Party calls for a concrete plan and timeline</a></li>
 <li><a href="https://newtalk.tw/news/view/2026-06-12/1041008" target="_blank" rel="noopener">Newtalk (新頭殼): Hook-turn removal trial cuts accidents by 21%; New Power Party urges the Ministry of Transportation to address road equity</a></li>
 <li><a href="https://news.tvbs.com.tw/life/3229047" target="_blank" rel="noopener">TVBS: NTU data show accidents fell 20% after Tainan removed the hook-turn; New Power Party urges national traffic reform</a></li>
+<li><a href="https://www.cna.com.tw/news/ahel/202606120147.aspx" target="_blank" rel="noopener">Central News Agency (中央社): Mandatory motorcycle hook-turn sparks debate; New Power Party calls for a reform timeline</a></li>
 <li><a href="https://www.ettoday.net/news/20260502/3158984.htm" target="_blank" rel="noopener">ETtoday: Accidents down 21% after removing the hook-turn; medical costs cut 4.7%</a></li>
 <li><a href="https://news.ltn.com.tw/news/life/breakingnews/5422721" target="_blank" rel="noopener">Liberty Times Net (自由時報): NTU empirical study finds removing the motorcycle hook-turn safer in specific settings</a></li>
 <li><a href="https://www.i-meihua.com/Article/Detail/48168" target="_blank" rel="noopener">Meihua News (梅花新聞網): NTU study finds removing the motorcycle hook-turn cuts accidents 21%; Ministry of Transportation rules out a nationwide removal</a></li>
 <li><a href="https://www.storm.mg/article/11126855" target="_blank" rel="noopener">Storm Media (風傳媒): Is removing the motorcycle hook-turn safer? NTU study finds accidents down 21% and medical costs down 4.7%</a></li>
 <li><a href="https://www.ntu.edu.tw/spotlight/2026/2482_20260429.html" target="_blank" rel="noopener">National Taiwan University — press release: How can institutional reform improve road safety?</a></li>
 <li><a href="https://www.chinatimes.com/newspapers/20260412000322-260121" target="_blank" rel="noopener">China Times (中國時報): Removing the motorcycle hook-turn cuts accidents 21%</a></li>
+<li><a href="https://www.ettoday.net/news/20260225/3122785.htm" target="_blank" rel="noopener">ETtoday: Accidents down 21% after Tainan removes the hook-turn; Hualien county councilor pledges a review of local traffic rules if elected</a></li>
 <li><a href="https://cnews.com.tw/250260224a05/" target="_blank" rel="noopener">CNEWS (匯流新聞網): Hualien county councilor calls for science-based traffic policy in review of the motorcycle hook-turn rule</a></li>
 </ul></div>
 ```
