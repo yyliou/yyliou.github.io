@@ -141,7 +141,7 @@ My research has primarily been published in international journals within the fi
 ```{=html}
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><iframe id="vosviewerMap" class="vos-embed" allowfullscreen="true" width="100%" height="75%" style="max-width: 1000px; min-height: 500px" title="Topic network graph of research themes including economics, environmental science, agriculture, revenue, and COVID-19" loading="lazy"></iframe></p>
+<p><iframe id="vosviewerMap" class="vos-embed" allowfullscreen="true" width="100%" height="75%" style="max-width: 1000px; min-height: 500px" title="Topic network graph" loading="lazy"></iframe></p>
 <figcaption>A network of the research topics spanning my publications.</figcaption>
 </figure>
 </div>
