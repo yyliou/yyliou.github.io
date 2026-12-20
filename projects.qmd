@@ -12,7 +12,7 @@ title: "Projects"
 :::
 
 ::: paper-meta
-Jan–Mar 2027 · National Science and Technology Council · NSTC115-2119-M002-008
+Jan–Mar 2027 · National Science and Technology Council · NSTC 115-2119-M-002-008
 :::
 
 ::: paper-links
@@ -26,7 +26,7 @@ Jan–Mar 2027 · National Science and Technology Council · NSTC115-2119-M002-0
 :::
 
 ::: paper-meta
-Jan–Mar 2027 · National Science and Technology Council · NSTC115-2410-H002-196
+Jan–Mar 2027 · National Science and Technology Council · NSTC 115-2410-H-002-196
 :::
 
 ::: paper-links
@@ -74,7 +74,7 @@ May–Dec 2026 · Climate Change Administration, Ministry of Environment
 :::
 
 ::: paper-meta
-Mar 2026 · National Science and Technology Council · NSTC114-2119-M002-014
+Mar 2026 · National Science and Technology Council · NSTC 114-2119-M-002-014
 :::
 
 ::: paper-links
@@ -88,7 +88,7 @@ Mar 2026 · National Science and Technology Council · NSTC114-2119-M002-014
 :::
 
 ::: paper-meta
-Jan–Feb, Apr, Aug–Oct 2026 · National Science and Technology Council · NSTC114-2410-H002-244
+Jan–Feb, Apr, Aug–Oct 2026 · National Science and Technology Council · NSTC 114-2410-H-002-244
 :::
 
 ::: paper-links
@@ -126,7 +126,7 @@ May–Jun 2025 · Ministry of Agriculture · 114農基金-永續-11
 :::
 
 ::: paper-meta
-Jan–Mar 2025 · National Science and Technology Council · NSTC113-2119-M002-027
+Jan–Mar 2025 · National Science and Technology Council · NSTC 113-2119-M-002-027
 :::
 
 ::: paper-links
@@ -140,7 +140,7 @@ Jan–Mar 2025 · National Science and Technology Council · NSTC113-2119-M002-0
 :::
 
 ::: paper-meta
-Oct–Dec 2024, Apr–Jun 2025 · National Science and Technology Council · NSTC113-2410-H002-244
+Oct–Dec 2024, Apr–Jun 2025 · National Science and Technology Council · NSTC 113-2410-H-002-244
 :::
 
 ::: paper-links
@@ -192,7 +192,7 @@ Jan–Aug 2024 · Fair Trade Commission · FTC-113-G02
 :::
 
 ::: paper-meta
-Jan–Apr 2024 · Ministry of Science and Technology · MOST110-2621-M002-018-MY3
+Jan–Apr 2024 · Ministry of Science and Technology · MOST 110-2621-M-002-018-MY3
 :::
 
 ::: paper-links
@@ -206,7 +206,7 @@ Jan–Apr 2024 · Ministry of Science and Technology · MOST110-2621-M002-018-MY
 :::
 
 ::: paper-meta
-Jan–Apr 2024 · National Science and Technology Council · NSTC112-2119-M002-025
+Jan–Apr 2024 · National Science and Technology Council · NSTC 112-2119-M-002-025
 :::
 
 ::: paper-links
@@ -254,7 +254,7 @@ Aug–Dec 2023 · Ministry of Education · 112L5A001B
 :::
 
 ::: paper-meta
-Jan–Jul 2023 · Ministry of Science and Technology · MOST111-2410-H002-230
+Jan–Jul 2023 · Ministry of Science and Technology · MOST 111-2410-H-002-230
 :::
 
 ::: paper-links
@@ -278,7 +278,7 @@ Aug–Dec 2022 · Council of Agriculture, Executive Yuan · 111農科-3.1.3-企-
 :::
 
 ::: paper-meta
-Feb–Jul 2022 · Ministry of Science and Technology · MOST110-2410-H002-219
+Feb–Jul 2022 · Ministry of Science and Technology · MOST 110-2410-H-002-219
 :::
 
 ::: paper-links
@@ -292,7 +292,7 @@ Feb–Jul 2022 · Ministry of Science and Technology · MOST110-2410-H002-219
 :::
 
 ::: paper-meta
-Jan–Jul 2021 · Ministry of Science and Technology · MOST109-2410-H002-128
+Jan–Jul 2021 · Ministry of Science and Technology · MOST 109-2410-H-002-128
 :::
 
 ::: paper-links
@@ -316,7 +316,7 @@ Mar–Jul, Aug–Dec 2020 · Council of Agriculture, Executive Yuan · 109農再
 :::
 
 ::: paper-meta
-Jan–Aug 2020 · Ministry of Science and Technology · MOST108-2410-H002-053
+Jan–Aug 2020 · Ministry of Science and Technology · MOST 108-2410-H-002-053
 :::
 
 ::: paper-links
