@@ -3,11 +3,11 @@ title: "Yu-You Liou"
 pagetitle: "Yu-You Liou 劉昱佑"
 subtitle: ""
 description: "Ph.D. Candidate, National Taiwan University<br>Adjunct Lecturer, Shih Chien University"
-description-meta: "I am a Ph.D. candidate at National Taiwan University and an adjunct lecturer at Shih Chien University, where I teach undergraduate statistics, data analysis, and applied programming. My research interests are environmental economics and natural resource management, transportation economics and traffic safety, agricultural economics, land and housing markets, and applied microeconometrics and causal inference."
+description-meta: "I am a Ph.D. candidate at National Taiwan University and an adjunct lecturer at Shih Chien University, where I teach undergraduate statistics, data analysis, programming, and applied AI. My research interests are environmental economics and natural resource management, transportation economics and traffic safety, agricultural economics, land and housing markets, and applied microeconometrics and causal inference."
 open-graph:
-  description: "I am a Ph.D. candidate at National Taiwan University and an adjunct lecturer at Shih Chien University, where I teach undergraduate statistics, data analysis, and applied programming. My research interests are environmental economics and natural resource management, transportation economics and traffic safety, agricultural economics, land and housing markets, and applied microeconometrics and causal inference."
+  description: "I am a Ph.D. candidate at National Taiwan University and an adjunct lecturer at Shih Chien University, where I teach undergraduate statistics, data analysis, programming, and applied AI. My research interests are environmental economics and natural resource management, transportation economics and traffic safety, agricultural economics, land and housing markets, and applied microeconometrics and causal inference."
 twitter-card:
-  description: "I am a Ph.D. candidate at National Taiwan University and an adjunct lecturer at Shih Chien University, where I teach undergraduate statistics, data analysis, and applied programming. My research interests are environmental economics and natural resource management, transportation economics and traffic safety, agricultural economics, land and housing markets, and applied microeconometrics and causal inference."
+  description: "I am a Ph.D. candidate at National Taiwan University and an adjunct lecturer at Shih Chien University, where I teach undergraduate statistics, data analysis, programming, and applied AI. My research interests are environmental economics and natural resource management, transportation economics and traffic safety, agricultural economics, land and housing markets, and applied microeconometrics and causal inference."
 about:
     template: trestles
     image: pic.webp
@@ -20,7 +20,7 @@ My work spans agriculture, energy, transportation, and urban economics, using ca
 
 John Tukey once said, “The best thing about being a statistician is that you get to play in everyone’s backyard.” I am not a statistician, but for me, this is also what makes research interesting.
 
-Alongside research, I teach statistics, data analysis, and applied programming at Shih Chien University. I hope to continue starting from important questions in the real world and using data and empirical methods to understand how policy shapes our environment and society.
+Alongside research, I teach statistics, data analysis, programming, and applied AI at Shih Chien University. I hope to continue starting from important questions in the real world and using data and empirical methods to understand how policy shapes our environment and society.
 
 ## **Education**
 

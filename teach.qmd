@@ -67,11 +67,25 @@ Programming for Applications
 :::
 
 ::: paper-meta
-Undergraduate, 2 credits. Spring 2024, 2025, 2026, 2027.
+Undergraduate, 2 credits. Spring 2024, 2025, 2026.
 :::
 
 ::: paper-desc
 An introduction to programming fundamentals in R, emphasizing how to translate practical business and data problems into working code through weekly in-class exercises.
+:::
+::::::::
+
+:::::::: paper-entry
+::: paper-title
+Programming Mindset and Applied AI
+:::
+
+::: paper-meta
+Undergraduate, 2 credits. Spring 2027.
+:::
+
+::: paper-desc
+An introduction to programming fundamentals in R with applications of AI, emphasizing how to translate practical business and data problems into working code through weekly in-class exercises.
 :::
 ::::::::
 
