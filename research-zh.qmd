@@ -959,6 +959,7 @@ document.addEventListener('DOMContentLoaded', function () {
 ## [**審稿**](https://yyliou.github.io/yyliou/cv/cert/referee-certificates.pdf)
 
 - [*Agribusiness*](https://onlinelibrary.wiley.com/journal/15206297)（5）
+- [*Business Strategy and the Environment*](https://onlinelibrary.wiley.com/journal/10990836)（1）
 - [*Communications Sustainability*](https://www.nature.com/commssustain/)（1）
 - [*Criminology & Public Policy*](https://onlinelibrary.wiley.com/journal/17459133)（1）
 - [*Food Policy*](https://www.sciencedirect.com/journal/food-policy)（2）
