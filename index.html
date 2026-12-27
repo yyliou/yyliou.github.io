@@ -310,12 +310,34 @@ document.addEventListener('DOMContentLoaded', function () {
 
 <div class="landing">
 
-  <div class="landing-name">
-    <div class="landing-name-block">
-      <div class="landing-en">Yu-You Liou</div>
-      <div class="landing-divider"></div>
-      <div class="landing-zh" data-en="劉昱佑" data-zh="劉昱佑">劉昱佑</div>
+  <div class="landing-main">
+
+    <div class="landing-name">
+      <div class="landing-name-block">
+        <div class="landing-en">Yu-You Liou</div>
+        <div class="landing-divider"></div>
+        <div class="landing-zh" data-en="劉昱佑" data-zh="劉昱佑">劉昱佑</div>
+      </div>
     </div>
+
+    <figure class="landing-art figure">
+      <div class="landing-scrolls">
+        <img class="landing-scroll figure-img" src="couplet-right.webp" width="394" height="1500" alt="Right scroll of the couplet in clerical script: 讀書心細絲抽繭">
+        <img class="landing-scroll figure-img" src="couplet-left.webp" width="394" height="1500" alt="Left scroll of the couplet in clerical script: 鍊句功深石補天, signed 竹汀錢大昕">
+      </div>
+      <figcaption class="landing-label">
+        <p class="art-title">Seven-character Couplet in Clerical Script</p>
+        <button type="button" class="art-info" aria-label="About this work" aria-controls="art-details" aria-expanded="false" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')">i</button>
+        <div class="art-details" id="art-details">
+          <p class="art-meta">Qian Daxin (1728–1804), a Qing dynasty historian</p>
+          <p class="art-text"><span class="art-line"><span lang="zh-Hant">讀書心細絲抽繭</span><span class="art-side">right scroll</span></span>Read carefully, like drawing silk from a cocoon.</p>
+          <p class="art-text"><span class="art-line"><span lang="zh-Hant">鍊句功深石補天</span><span class="art-side">left scroll</span></span>Polish each sentence, like mending the sky with stone.</p>
+          <p class="art-note">The couplet is about how to read and write. The second line refers to a Chinese myth in which the goddess Nüwa repaired the broken sky with melted stones.</p>
+        </div>
+        <p class="art-credit">National Palace Museum, Taipei, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> @ <a href="https://www.npm.gov.tw">www.npm.gov.tw</a></p>
+      </figcaption>
+    </figure>
+
   </div>
 
   <div class="landing-footer">
