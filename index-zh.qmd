@@ -19,19 +19,15 @@ page-layout: custom
     </div>
 
     <figure class="landing-art">
-      <div class="landing-scrolls">
-        <img class="landing-scroll" src="couplet-right.webp" width="394" height="1500"
-             alt="清錢大昕隸書七言聯上聯：讀書心細絲抽繭">
-        <img class="landing-scroll" src="couplet-left.webp" width="394" height="1500"
-             alt="清錢大昕隸書七言聯下聯：鍊句功深石補天，款署竹汀錢大昕">
-      </div>
+      <img class="landing-scroll" src="red-cliff-ode.webp" width="1180" height="1500"
+           alt="宋蘇軾書前赤壁賦節錄六行，自「之間物各有主」至「是造物者之無盡藏」">
       <figcaption class="landing-label">
-        <p class="art-title">清錢大昕隸書七言聯　軸</p>
+        <p class="art-title">宋蘇軾書前赤壁賦　卷（節錄）</p>
         <button type="button" class="art-info" aria-label="作品說明" aria-controls="art-details" aria-expanded="false"
                 onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')">i</button>
+        <p class="art-meta">國寶　法書</p>
         <div class="art-details" id="art-details">
-          <p class="art-meta">法書</p>
-          <p class="art-text">讀書心細絲抽繭。<br>鍊句功深石補天。<br>竹汀錢大昕。</p>
+          <p class="art-text">蘇軾筆下的江上清風與山間明月，「取之無禁，用之不竭」，兼具非排他性與非敵對性，是純粹公共財。然而，當共有資源也被視為「無盡藏」，污染與耗竭的成本轉嫁給環境與大眾，便可能形成共有財悲劇與市場失靈。蘇軾所言「物各有主」，與產權界定及外部成本內部化相互呼應。如何以政策工具調節資源使用，並評估其成效，則是當代環境治理的重要議題。</p>
         </div>
         <p class="art-credit">國立故宮博物院，臺北，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hant">CC BY 4.0</a> @ <a href="https://www.npm.gov.tw">www.npm.gov.tw</a></p>
       </figcaption>

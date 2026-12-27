@@ -19,21 +19,15 @@ page-layout: custom
     </div>
 
     <figure class="landing-art">
-      <div class="landing-scrolls">
-        <img class="landing-scroll" src="couplet-right.webp" width="394" height="1500"
-             alt="Right scroll of the couplet in clerical script: 讀書心細絲抽繭">
-        <img class="landing-scroll" src="couplet-left.webp" width="394" height="1500"
-             alt="Left scroll of the couplet in clerical script: 鍊句功深石補天, signed 竹汀錢大昕">
-      </div>
+      <img class="landing-scroll" src="red-cliff-ode.webp" width="1180" height="1500"
+           alt="Six columns of Su Shi's handwriting, from 之間物各有主 to 是造物者之無盡藏">
       <figcaption class="landing-label">
-        <p class="art-title">Seven-character Couplet in Clerical Script</p>
+        <p class="art-title">Former Ode on the Red Cliff (excerpt)</p>
         <button type="button" class="art-info" aria-label="About this work" aria-controls="art-details" aria-expanded="false"
                 onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')">i</button>
-        <p class="art-meta">Qian Daxin (1728–1804), a Qing dynasty historian</p>
+        <p class="art-meta">National Treasure, calligraphy by Su Shi (1037–1101)</p>
         <div class="art-details" id="art-details">
-          <p class="art-text"><span class="art-line"><span lang="zh-Hant">讀書心細絲抽繭</span><span class="art-side">right scroll</span></span>Read carefully, like drawing silk from a cocoon.</p>
-          <p class="art-text"><span class="art-line"><span lang="zh-Hant">鍊句功深石補天</span><span class="art-side">left scroll</span></span>Polish each sentence, like mending the sky with stone.</p>
-          <p class="art-note">The couplet is about how to read and write. The second line refers to a Chinese myth in which the goddess Nüwa repaired the broken sky with melted stones.</p>
+          <p class="art-text">Su Shi wrote that the river breeze and the mountain moon are free to all and never run out. Economists call them pure public goods. Other natural resources can run out. When people use them as if they were endless, everyone bears the cost of pollution and overuse. This is the tragedy of the commons. Su Shi also wrote that everything has its owner, which is close to the idea of property rights. How to manage natural resources, and whether policies work, are key questions in environmental governance today.</p>
         </div>
         <p class="art-credit">National Palace Museum, Taipei, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> @ <a href="https://www.npm.gov.tw">www.npm.gov.tw</a></p>
       </figcaption>
